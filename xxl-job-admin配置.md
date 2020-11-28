@@ -1,7 +1,7 @@
 # 添加执行器
 执行器管理->新增执行器,执行器列表如下：
 ```
-AppName	名称	注册方式	OnLine 机器地址	操作
+AppName		名称		注册方式	OnLine 		机器地址	操作
 golang-jobs	golang执行器	自动注册	无
 ```
 
